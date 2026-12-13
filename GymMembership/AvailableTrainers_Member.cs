@@ -80,18 +80,18 @@ namespace GymMembership
                     row.Cells[3].Style.BackColor = Color.Red;
                     row.Cells[3].Style.ForeColor = Color.White;
 
-               // Row Header Color
-                  dataGridView1.EnableHeadersVisualStyles = false;
+                    // Row Header Color
+                    dataGridView1.EnableHeadersVisualStyles = false;
 
-                 dataGridView1.RowHeadersDefaultCellStyle.BackColor =
-                       Color.FromArgb(52, 45, 120);
+                    dataGridView1.RowHeadersDefaultCellStyle.BackColor =
+                          Color.FromArgb(52, 45, 120);
 
-                 dataGridView1.RowHeadersDefaultCellStyle.ForeColor = Color.White;
+                    dataGridView1.RowHeadersDefaultCellStyle.ForeColor = Color.White;
 
-                 dataGridView1.RowHeadersDefaultCellStyle.SelectionBackColor =
-                       Color.FromArgb(90, 70, 180);
-                dataGridView1.RowHeadersDefaultCellStyle.SelectionForeColor =
-                       Color.White;
+                    dataGridView1.RowHeadersDefaultCellStyle.SelectionBackColor =
+                          Color.FromArgb(90, 70, 180);
+                    dataGridView1.RowHeadersDefaultCellStyle.SelectionForeColor =
+                           Color.White;
                     // Row Height
                     dataGridView1.RowTemplate.Height = 60;
 
@@ -105,15 +105,18 @@ namespace GymMembership
                     dataGridView1.DefaultCellStyle.Alignment =
                         DataGridViewContentAlignment.MiddleLeft;
 
-                dataGridView1.BackgroundColor =
-                 Color.FromArgb(30, 27, 55);
+                    dataGridView1.BackgroundColor =
+                     Color.FromArgb(30, 27, 55);
 
-               dataGridView1.GridColor = Color.FromArgb(90, 70, 180);
+                    dataGridView1.GridColor = Color.FromArgb(90, 70, 180);
                 }
             }
         }
 
+        private void panel13_Paint(object sender, PaintEventArgs e)
+        {
 
+        }
     }
 
 }
