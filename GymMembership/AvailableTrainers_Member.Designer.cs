@@ -383,7 +383,7 @@
             button4.Location = new Point(104, 381);
             button4.Margin = new Padding(3, 4, 3, 4);
             button4.Name = "button4";
-            button4.Size = new Size(154, 37);
+            button4.Size = new Size(219, 37);
             button4.TabIndex = 8;
             button4.Text = "Membership Plans";
             button4.UseVisualStyleBackColor = false;

@@ -28,10 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
             panel1 = new Panel();
             button15 = new Button();
-            button14 = new Button();
             button13 = new Button();
             button8 = new Button();
             panel17 = new Panel();
@@ -52,7 +51,6 @@
             panel16 = new Panel();
             label13 = new Label();
             panel13 = new Panel();
-            panel8 = new Panel();
             panel11 = new Panel();
             label11 = new Label();
             pictureBox15 = new PictureBox();
@@ -67,6 +65,7 @@
             label8 = new Label();
             label7 = new Label();
             pictureBox14 = new PictureBox();
+            panel8 = new Panel();
             panel5 = new Panel();
             label6 = new Label();
             label5 = new Label();
@@ -100,6 +99,7 @@
             label2 = new Label();
             label1 = new Label();
             pictureBox1 = new PictureBox();
+            button14 = new Button();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox18).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox17).BeginInit();
@@ -168,20 +168,6 @@
             button15.TabIndex = 28;
             button15.Text = "+ Record Payment";
             button15.UseVisualStyleBackColor = false;
-            // 
-            // button14
-            // 
-            button14.BackColor = Color.MidnightBlue;
-            button14.FlatAppearance.BorderSize = 0;
-            button14.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button14.ForeColor = Color.WhiteSmoke;
-            button14.Location = new Point(978, 851);
-            button14.Margin = new Padding(3, 4, 3, 4);
-            button14.Name = "button14";
-            button14.Size = new Size(160, 47);
-            button14.TabIndex = 27;
-            button14.Text = "+ Create Plan";
-            button14.UseVisualStyleBackColor = false;
             // 
             // button13
             // 
@@ -287,7 +273,7 @@
             panel14.Location = new Point(432, 336);
             panel14.Margin = new Padding(3, 4, 3, 4);
             panel14.Name = "panel14";
-            panel14.Size = new Size(1081, 453);
+            panel14.Size = new Size(1194, 453);
             panel14.TabIndex = 8;
             // 
             // dataGridView1
@@ -295,13 +281,13 @@
             dataGridView1.AllowUserToAddRows = false;
             dataGridView1.BackgroundColor = Color.FromArgb(30, 30, 30);
             dataGridView1.BorderStyle = BorderStyle.None;
-            dataGridViewCellStyle2.BackColor = Color.FromArgb(52, 45, 118);
-            dataGridViewCellStyle2.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle2.ForeColor = SystemColors.Info;
-            dataGridViewCellStyle2.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle2.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.True;
-            dataGridView1.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle3.BackColor = Color.FromArgb(52, 45, 118);
+            dataGridViewCellStyle3.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle3.ForeColor = SystemColors.Info;
+            dataGridViewCellStyle3.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle3.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle3.WrapMode = DataGridViewTriState.True;
+            dataGridView1.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle3;
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dataGridView1.Columns.AddRange(new DataGridViewColumn[] { colMemberID, Column1, Column2, Column3, Column4, Column6 });
             dataGridView1.EnableHeadersVisualStyles = false;
@@ -312,6 +298,7 @@
             dataGridView1.RowTemplate.Height = 40;
             dataGridView1.Size = new Size(1047, 321);
             dataGridView1.TabIndex = 15;
+            dataGridView1.CellContentClick += dataGridView1_CellContentClick;
             // 
             // colMemberID
             // 
@@ -397,16 +384,6 @@
             panel13.Name = "panel13";
             panel13.Size = new Size(412, 10);
             panel13.TabIndex = 7;
-            // 
-            // panel8
-            // 
-            panel8.BackColor = Color.FromArgb(52, 45, 118);
-            panel8.Location = new Point(3, 1);
-            panel8.Margin = new Padding(3, 4, 3, 4);
-            panel8.Name = "panel8";
-            panel8.Size = new Size(17, 152);
-            panel8.TabIndex = 0;
-            panel8.Paint += panel8_Paint;
             // 
             // panel11
             // 
@@ -566,6 +543,16 @@
             pictureBox14.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox14.TabIndex = 19;
             pictureBox14.TabStop = false;
+            // 
+            // panel8
+            // 
+            panel8.BackColor = Color.FromArgb(52, 45, 118);
+            panel8.Location = new Point(3, 1);
+            panel8.Margin = new Padding(3, 4, 3, 4);
+            panel8.Name = "panel8";
+            panel8.Size = new Size(17, 152);
+            panel8.TabIndex = 0;
+            panel8.Paint += panel8_Paint;
             // 
             // panel5
             // 
@@ -1020,6 +1007,20 @@
             pictureBox1.TabIndex = 0;
             pictureBox1.TabStop = false;
             // 
+            // button14
+            // 
+            button14.BackColor = Color.MidnightBlue;
+            button14.FlatAppearance.BorderSize = 0;
+            button14.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            button14.ForeColor = Color.WhiteSmoke;
+            button14.Location = new Point(978, 851);
+            button14.Margin = new Padding(3, 4, 3, 4);
+            button14.Name = "button14";
+            button14.Size = new Size(160, 47);
+            button14.TabIndex = 27;
+            button14.Text = "+ Create Plan";
+            button14.UseVisualStyleBackColor = false;
+            // 
             // Admin_Dashboard
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -1133,9 +1134,9 @@
         private Button button8;
         private Panel panel17;
         private Button button15;
-        private Button button14;
         private Button button13;
         private Button button9;
         private PictureBox pictureBox10;
+        private Button button14;
     }
 }
