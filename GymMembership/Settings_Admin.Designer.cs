@@ -29,13 +29,25 @@
         private void InitializeComponent()
         {
             panel1 = new Panel();
-            pictureBox18 = new PictureBox();
-            pictureBox17 = new PictureBox();
-            label15 = new Label();
-            panel15 = new Panel();
-            label14 = new Label();
-            panel13 = new Panel();
+            button12 = new Button();
+            button8 = new Button();
+            panel5 = new Panel();
+            textBox3 = new TextBox();
+            textBox2 = new TextBox();
+            textBox1 = new TextBox();
+            label7 = new Label();
+            label6 = new Label();
+            label5 = new Label();
+            label4 = new Label();
+            panel9 = new Panel();
+            panel7 = new Panel();
+            label12 = new Label();
+            pictureBox9 = new PictureBox();
+            pictureBox13 = new PictureBox();
             label3 = new Label();
+            label9 = new Label();
+            panel13 = new Panel();
+            label10 = new Label();
             panel2 = new Panel();
             pictureBox10 = new PictureBox();
             button9 = new Button();
@@ -62,9 +74,13 @@
             label2 = new Label();
             label1 = new Label();
             pictureBox1 = new PictureBox();
+            pictureBox17 = new PictureBox();
+            label15 = new Label();
+            textBox4 = new TextBox();
             panel1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBox18).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox17).BeginInit();
+            panel5.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox9).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox13).BeginInit();
             panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox10).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox12).BeginInit();
@@ -77,99 +93,244 @@
             ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox17).BeginInit();
             SuspendLayout();
             // 
             // panel1
             // 
             panel1.BackColor = Color.FromArgb(28, 25, 54);
+            panel1.Controls.Add(button12);
+            panel1.Controls.Add(button8);
+            panel1.Controls.Add(panel5);
+            panel1.Controls.Add(pictureBox9);
+            panel1.Controls.Add(pictureBox13);
+            panel1.Controls.Add(label3);
+            panel1.Controls.Add(label9);
+            panel1.Controls.Add(panel13);
+            panel1.Controls.Add(label10);
             panel1.Controls.Add(panel2);
-            panel1.Controls.Add(pictureBox18);
             panel1.Controls.Add(pictureBox17);
             panel1.Controls.Add(label15);
-            panel1.Controls.Add(panel15);
-            panel1.Controls.Add(label14);
-            panel1.Controls.Add(panel13);
-            panel1.Controls.Add(label3);
             panel1.Dock = DockStyle.Fill;
             panel1.Location = new Point(0, 0);
             panel1.Name = "panel1";
-            panel1.Size = new Size(1566, 999);
+            panel1.Size = new Size(1738, 1131);
             panel1.TabIndex = 7;
             // 
-            // pictureBox18
+            // button12
             // 
-            pictureBox18.ErrorImage = null;
-            pictureBox18.Image = Properties.Resources.calendar;
-            pictureBox18.Location = new Point(1295, 23);
-            pictureBox18.Margin = new Padding(3, 4, 3, 4);
-            pictureBox18.Name = "pictureBox18";
-            pictureBox18.Size = new Size(29, 23);
-            pictureBox18.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBox18.TabIndex = 22;
-            pictureBox18.TabStop = false;
+            button12.BackColor = Color.MediumSlateBlue;
+            button12.FlatAppearance.BorderSize = 0;
+            button12.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            button12.ForeColor = Color.Beige;
+            button12.Location = new Point(1398, 494);
+            button12.Margin = new Padding(3, 4, 3, 4);
+            button12.Name = "button12";
+            button12.Size = new Size(187, 52);
+            button12.TabIndex = 41;
+            button12.Text = "Discard";
+            button12.UseVisualStyleBackColor = false;
             // 
-            // pictureBox17
+            // button8
             // 
-            pictureBox17.ErrorImage = null;
-            pictureBox17.Image = Properties.Resources.wall_clocks;
-            pictureBox17.Location = new Point(1441, 23);
-            pictureBox17.Margin = new Padding(3, 4, 3, 4);
-            pictureBox17.Name = "pictureBox17";
-            pictureBox17.Size = new Size(21, 20);
-            pictureBox17.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBox17.TabIndex = 21;
-            pictureBox17.TabStop = false;
+            button8.BackColor = Color.MediumSlateBlue;
+            button8.FlatAppearance.BorderSize = 0;
+            button8.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            button8.ForeColor = Color.Beige;
+            button8.Location = new Point(1193, 494);
+            button8.Margin = new Padding(3, 4, 3, 4);
+            button8.Name = "button8";
+            button8.Size = new Size(187, 52);
+            button8.TabIndex = 40;
+            button8.Text = "Save All Settings";
+            button8.UseVisualStyleBackColor = false;
             // 
-            // label15
+            // panel5
             // 
-            label15.AutoSize = true;
-            label15.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label15.ForeColor = Color.White;
-            label15.Location = new Point(1469, 23);
-            label15.Name = "label15";
-            label15.Size = new Size(80, 23);
-            label15.TabIndex = 13;
-            label15.Text = "11:11 pm";
+            panel5.BackColor = Color.FromArgb(13, 11, 23);
+            panel5.BackgroundImageLayout = ImageLayout.None;
+            panel5.Controls.Add(textBox4);
+            panel5.Controls.Add(textBox3);
+            panel5.Controls.Add(textBox2);
+            panel5.Controls.Add(textBox1);
+            panel5.Controls.Add(label7);
+            panel5.Controls.Add(label6);
+            panel5.Controls.Add(label5);
+            panel5.Controls.Add(label4);
+            panel5.Controls.Add(panel9);
+            panel5.Controls.Add(panel7);
+            panel5.Controls.Add(label12);
+            panel5.ForeColor = SystemColors.ControlLight;
+            panel5.Location = new Point(423, 149);
+            panel5.Margin = new Padding(3, 4, 3, 4);
+            panel5.Name = "panel5";
+            panel5.Size = new Size(626, 329);
+            panel5.TabIndex = 38;
             // 
-            // panel15
+            // textBox3
             // 
-            panel15.BackColor = Color.FromArgb(52, 45, 118);
-            panel15.Location = new Point(1423, 16);
-            panel15.Margin = new Padding(3, 4, 3, 4);
-            panel15.Name = "panel15";
-            panel15.Size = new Size(11, 44);
-            panel15.TabIndex = 12;
+            textBox3.Location = new Point(274, 190);
+            textBox3.Name = "textBox3";
+            textBox3.Size = new Size(288, 27);
+            textBox3.TabIndex = 38;
             // 
-            // label14
+            // textBox2
             // 
-            label14.AutoSize = true;
-            label14.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label14.ForeColor = Color.White;
-            label14.Location = new Point(1326, 23);
-            label14.Name = "label14";
-            label14.Size = new Size(112, 23);
-            label14.TabIndex = 11;
-            label14.Text = "Dec 18, 2026 ";
+            textBox2.Location = new Point(274, 133);
+            textBox2.Name = "textBox2";
+            textBox2.Size = new Size(288, 27);
+            textBox2.TabIndex = 37;
             // 
-            // panel13
+            // textBox1
             // 
-            panel13.BackColor = Color.MediumSlateBlue;
-            panel13.Location = new Point(439, 103);
-            panel13.Margin = new Padding(3, 4, 3, 4);
-            panel13.Name = "panel13";
-            panel13.Size = new Size(256, 13);
-            panel13.TabIndex = 7;
+            textBox1.Location = new Point(274, 74);
+            textBox1.Name = "textBox1";
+            textBox1.Size = new Size(288, 27);
+            textBox1.TabIndex = 36;
+            // 
+            // label7
+            // 
+            label7.AutoSize = true;
+            label7.BackColor = Color.Transparent;
+            label7.Font = new Font("Century Gothic", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label7.ForeColor = Color.FromArgb(173, 167, 232);
+            label7.Location = new Point(51, 241);
+            label7.Name = "label7";
+            label7.Size = new Size(81, 22);
+            label7.TabIndex = 34;
+            label7.Text = "Address";
+            // 
+            // label6
+            // 
+            label6.AutoSize = true;
+            label6.BackColor = Color.Transparent;
+            label6.Font = new Font("Century Gothic", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label6.ForeColor = Color.FromArgb(173, 167, 232);
+            label6.Location = new Point(51, 187);
+            label6.Name = "label6";
+            label6.Size = new Size(168, 22);
+            label6.TabIndex = 33;
+            label6.Text = "Phone/Telephone";
+            // 
+            // label5
+            // 
+            label5.AutoSize = true;
+            label5.BackColor = Color.Transparent;
+            label5.Font = new Font("Century Gothic", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label5.ForeColor = Color.FromArgb(173, 167, 232);
+            label5.Location = new Point(50, 138);
+            label5.Name = "label5";
+            label5.Size = new Size(132, 22);
+            label5.TabIndex = 32;
+            label5.Text = "Contact Email";
+            label5.Click += label5_Click;
+            // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.BackColor = Color.Transparent;
+            label4.Font = new Font("Century Gothic", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label4.ForeColor = Color.FromArgb(173, 167, 232);
+            label4.Location = new Point(51, 79);
+            label4.Name = "label4";
+            label4.Size = new Size(111, 22);
+            label4.TabIndex = 31;
+            label4.Text = "Gym Name";
+            // 
+            // panel9
+            // 
+            panel9.BackColor = Color.MediumSlateBlue;
+            panel9.Location = new Point(272, 29);
+            panel9.Margin = new Padding(3, 4, 3, 4);
+            panel9.Name = "panel9";
+            panel9.Size = new Size(258, 10);
+            panel9.TabIndex = 30;
+            // 
+            // panel7
+            // 
+            panel7.BackColor = Color.FromArgb(52, 45, 118);
+            panel7.Location = new Point(0, 3);
+            panel7.Margin = new Padding(3, 4, 3, 4);
+            panel7.Name = "panel7";
+            panel7.Size = new Size(16, 576);
+            panel7.TabIndex = 28;
+            // 
+            // label12
+            // 
+            label12.AutoSize = true;
+            label12.Font = new Font("Century Gothic", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label12.ForeColor = SystemColors.ButtonHighlight;
+            label12.Location = new Point(49, 23);
+            label12.Name = "label12";
+            label12.Size = new Size(146, 19);
+            label12.TabIndex = 11;
+            label12.Text = "Gym Information";
+            // 
+            // pictureBox9
+            // 
+            pictureBox9.ErrorImage = null;
+            pictureBox9.Image = Properties.Resources.calendar;
+            pictureBox9.Location = new Point(1418, 23);
+            pictureBox9.Margin = new Padding(3, 4, 3, 4);
+            pictureBox9.Name = "pictureBox9";
+            pictureBox9.Size = new Size(29, 23);
+            pictureBox9.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox9.TabIndex = 37;
+            pictureBox9.TabStop = false;
+            // 
+            // pictureBox13
+            // 
+            pictureBox13.ErrorImage = null;
+            pictureBox13.Image = Properties.Resources.wall_clocks;
+            pictureBox13.Location = new Point(1564, 23);
+            pictureBox13.Margin = new Padding(3, 4, 3, 4);
+            pictureBox13.Name = "pictureBox13";
+            pictureBox13.Size = new Size(21, 20);
+            pictureBox13.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox13.TabIndex = 36;
+            pictureBox13.TabStop = false;
             // 
             // label3
             // 
             label3.AutoSize = true;
-            label3.Font = new Font("Segoe UI", 36F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label3.ForeColor = SystemColors.ButtonHighlight;
-            label3.Location = new Point(423, 16);
+            label3.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label3.ForeColor = Color.White;
+            label3.Location = new Point(1592, 23);
             label3.Name = "label3";
-            label3.Size = new Size(263, 81);
-            label3.TabIndex = 1;
-            label3.Text = "Settings";
+            label3.Size = new Size(80, 23);
+            label3.TabIndex = 35;
+            label3.Text = "11:11 pm";
+            // 
+            // label9
+            // 
+            label9.AutoSize = true;
+            label9.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label9.ForeColor = Color.White;
+            label9.Location = new Point(1449, 23);
+            label9.Name = "label9";
+            label9.Size = new Size(112, 23);
+            label9.TabIndex = 34;
+            label9.Text = "Dec 18, 2026 ";
+            // 
+            // panel13
+            // 
+            panel13.BackColor = Color.MediumSlateBlue;
+            panel13.Location = new Point(423, 106);
+            panel13.Margin = new Padding(3, 4, 3, 4);
+            panel13.Name = "panel13";
+            panel13.Size = new Size(256, 13);
+            panel13.TabIndex = 33;
+            // 
+            // label10
+            // 
+            label10.AutoSize = true;
+            label10.Font = new Font("Segoe UI", 36F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label10.ForeColor = SystemColors.ButtonHighlight;
+            label10.Location = new Point(407, 19);
+            label10.Name = "label10";
+            label10.Size = new Size(263, 81);
+            label10.TabIndex = 32;
+            label10.Text = "Settings";
             // 
             // panel2
             // 
@@ -538,19 +699,51 @@
             pictureBox1.TabIndex = 0;
             pictureBox1.TabStop = false;
             // 
+            // pictureBox17
+            // 
+            pictureBox17.ErrorImage = null;
+            pictureBox17.Image = Properties.Resources.wall_clocks;
+            pictureBox17.Location = new Point(1441, 23);
+            pictureBox17.Margin = new Padding(3, 4, 3, 4);
+            pictureBox17.Name = "pictureBox17";
+            pictureBox17.Size = new Size(21, 20);
+            pictureBox17.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox17.TabIndex = 21;
+            pictureBox17.TabStop = false;
+            // 
+            // label15
+            // 
+            label15.AutoSize = true;
+            label15.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label15.ForeColor = Color.White;
+            label15.Location = new Point(1469, 23);
+            label15.Name = "label15";
+            label15.Size = new Size(80, 23);
+            label15.TabIndex = 13;
+            label15.Text = "11:11 pm";
+            // 
+            // textBox4
+            // 
+            textBox4.Location = new Point(274, 241);
+            textBox4.Name = "textBox4";
+            textBox4.Size = new Size(288, 27);
+            textBox4.TabIndex = 39;
+            // 
             // Settings_Admin
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1566, 999);
+            ClientSize = new Size(1738, 1131);
             Controls.Add(panel1);
             Margin = new Padding(3, 4, 3, 4);
             Name = "Settings_Admin";
             Text = "Settings_Admin";
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBox18).EndInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox17).EndInit();
+            panel5.ResumeLayout(false);
+            panel5.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox9).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox13).EndInit();
             panel2.ResumeLayout(false);
             panel2.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox10).EndInit();
@@ -564,19 +757,15 @@
             ((System.ComponentModel.ISupportInitialize)pictureBox3).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox17).EndInit();
             ResumeLayout(false);
         }
 
         #endregion
 
         private Panel panel1;
-        private PictureBox pictureBox18;
         private PictureBox pictureBox17;
         private Label label15;
-        private Panel panel15;
-        private Label label14;
-        private Panel panel13;
-        private Label label3;
         private Panel panel2;
         private PictureBox pictureBox10;
         private Button button9;
@@ -603,5 +792,25 @@
         private Label label2;
         private Label label1;
         private PictureBox pictureBox1;
+        private Button button12;
+        private Button button8;
+        private Panel panel5;
+        private TextBox textBox3;
+        private TextBox textBox2;
+        private TextBox textBox1;
+        private Label label7;
+        private Label label6;
+        private Label label5;
+        private Label label4;
+        private Panel panel9;
+        private Panel panel7;
+        private Label label12;
+        private PictureBox pictureBox9;
+        private PictureBox pictureBox13;
+        private Label label3;
+        private Label label9;
+        private Panel panel13;
+        private Label label10;
+        private TextBox textBox4;
     }
 }
